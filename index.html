@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Social Feed</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        #feed {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .post-card {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .post-card h4 {
+            margin: 0 0 5px 0;
+        }
+
+        .post-card p {
+            margin: 5px 0;
+        }
+
+        .comments p {
+            margin: 2px 0;
+            font-size: 0.9em;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        .error {
+            color: red;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Mini Social Feed</h2>
+    <div id="feed"></div>
+
+    <script src="feed.js"></script>
+
+</body>
+
+</html>
